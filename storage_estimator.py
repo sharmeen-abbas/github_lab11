@@ -3,9 +3,10 @@ student_name = input("Enter your name: ")
 file_count = int(input("Enter number of files: "))
 average_size_mb = float(input("Enter average file size in MB: "))
 upload_speed_mbps = float(input("Enter upload speed in Mbps: "))
+if upload_speed_mbps <= 0:
+    print("Error: Upload speed must be greater than 0 Mbps.")
 
 # Calculate total storage in MB, GB, and megabits
-# Add GB conversion method
 total_mb = file_count * average_size_mb
 total_gb = total_mb / 1024
 total_megabits = total_mb * 8
