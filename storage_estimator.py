@@ -5,6 +5,7 @@ average_size_mb = float(input("Enter average file size in MB: "))
 upload_speed_mbps = float(input("Enter upload speed in Mbps: "))
 
 # Calculate total storage in MB, GB, and megabits
+# Add GB conversion method
 total_mb = file_count * average_size_mb
 total_gb = total_mb / 1024
 total_megabits = total_mb * 8
