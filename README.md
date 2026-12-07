@@ -1,4 +1,4 @@
-# Storage and Transfer Time Estimator Main Version
+# Storage and Transfer Time Estimator Feature branch Version
 
 ## Purpose
 This Python program calculates the total storage required for a batch of files (in MB and GB) and estimates the ideal upload time (in seconds and minutes) based on the user's
