@@ -3,7 +3,8 @@
 ## Purpose
 This Python program calculates the total storage required for a batch of files (in MB and GB) and estimates the ideal upload time (in seconds and minutes) based on the user's
 
-## How to Run the Program
+## How to Run the Program.
+
 1. Open your terminal or Command Prompt.
 2. Navigate to the project folder (`Lab11_Git`).
 3. Run the script using Python:
